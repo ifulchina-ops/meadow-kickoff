@@ -1,0 +1,49 @@
+/* Meadow Kickoff page frame: a deep-green stadium backdrop, the canvas centred and scaled to
+   fit the window while keeping its 16:9 shape, and a quiet controls line beneath it. */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #0d2b1a;
+  color: #e8f3e4;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  background: radial-gradient(120% 90% at 50% 0%, #175c33 0%, #0d2b1a 70%);
+}
+
+#game-canvas {
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55), 0 0 0 2px rgba(255, 255, 255, 0.08);
+  background: #2e7d32;
+  cursor: crosshair;
+}
+
+#help-bar {
+  margin: 0;
+  max-width: 1280px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #b9d8ae;
+}
+
+#help-bar b {
+  color: #ffffff;
+  font-weight: 600;
+}
